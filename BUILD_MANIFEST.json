@@ -1,0 +1,11 @@
+{
+  "node": "NLP2Code",
+  "repo": "FacePrintPay/NLP2Code",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/NLP2Code_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 17,
+  "ts": "2026-12-16T12:58:17Z"
+}
